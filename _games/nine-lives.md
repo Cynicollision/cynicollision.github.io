@@ -1,6 +1,7 @@
 ---
 title: Nine Lives
 year: 2026
+featured: true
 description: A lane-crossing game in the spirit of Frogger, about a cat making its way across town.
 tech: TypeScript, VastGameKit
 image: /assets/images/nine-lives.png

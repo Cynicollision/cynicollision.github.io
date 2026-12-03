@@ -1,0 +1,11 @@
+{%- comment -%}
+  A compact project card for the home page: thumbnail, title, and one-line description, all linking to the project page.
+{%- endcomment -%}
+{%- assign project = include.project -%}
+<li class="card">
+  <a href="{{ project.url | relative_url }}">
+    {%- if project.image %}{% include shot.html project=project lazy=true %}{% endif %}
+    <h3 class="card-title">{{ project.title }}</h3>
+  </a>
+  <p>{{ project.description }}</p>
+</li>

@@ -1,4 +1,10 @@
 # Newest first.
+- name: Salesforce Certified Application Architect
+  date: Dec 2026
+  badge: /assets/images/sfcert-applicationarchitect.png
+- name: Salesforce Certified Platform Sharing and Visibility Architect
+  date: Dec 2026
+  badge: /assets/images/sfcert-sharingarchitect.png
 - name: Salesforce Certified Platform Data Architect
   date: Nov 2026
   badge: /assets/images/sfcert-dataarchitect.png
