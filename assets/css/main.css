@@ -1,27 +1,17 @@
 /* seannormoyle.net. Plain CSS, no build step. */
 
 :root {
-  --paper: #FBFBF9;
-  --ink: #1D2433;
-  --slate: #5A6372;
-  --rule: #E2E4E7;
-  --accent: #0B6770;
-  --well: #EFF1F0;
+  color-scheme: dark;
+  --paper: #18181B;
+  --ink: #E7E7EA;
+  --slate: #A1A1AA;
+  --rule: #2E2E34;
+  --accent: #B3A1F7;
+  --well: #222226;
   --measure: 36rem;
   --page: 46rem;
   --year-col: 6.5rem;
   --shot-col: 15rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #14181F;
-    --ink: #E4E6EA;
-    --slate: #9AA2AE;
-    --rule: #2A303A;
-    --accent: #6CC3C9;
-    --well: #1C2129;
-  }
 }
 
 /* Base */
@@ -129,7 +119,7 @@ main h2 {
   margin: 4rem 0 1.25rem;
 }
 
-/* Subsections, like Games and Tools */
+/* Subsections */
 main h3 {
   font-size: 1.2rem;
   font-style: italic;
@@ -146,6 +136,9 @@ p { margin: 0 0 1em; max-width: var(--measure); }
   color: var(--slate);
   margin: .6rem 0 1.5rem;
 }
+
+/* A page that opens straight into its text, with no lede. */
+.page-title + :not(.lede) { margin-top: 1.5rem; }
 
 .muted { color: var(--slate); }
 
@@ -335,9 +328,12 @@ main .entry .title {
   gap: 1rem;
 }
 
-main .game-head h4 {
+main .game-head h3 {
   font-size: 1.3rem;
+  font-style: normal;
   font-weight: 600;
+  color: var(--ink);
+  margin: 0;
 }
 
 .game-shot { grid-area: shot; display: block; }

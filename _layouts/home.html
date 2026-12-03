@@ -8,20 +8,11 @@ layout: base
 </div>
 {% include social-links.html %}
 
-<h2 id="projects">Projects</h2>
-
-<h3>Games</h3>
-{%- assign games = site.games | sort: "year" | reverse %}
-<div class="games">
-{%- for game in games %}
-{% include game-entry.html game=game %}
-{%- endfor %}
-</div>
-
-<h3>Tools</h3>
-{%- assign tools = site.tools | sort: "year" | reverse %}
+<h2 id="projects">Featured projects</h2>
+{%- assign featured = site.games | concat: site.tools | where: "featured", true | sort: "year" | reverse %}
 <ul class="entries">
-{%- for tool in tools %}
-{% include tool-entry.html tool=tool %}
+{%- for project in featured %}
+{% include project-entry.html project=project %}
 {%- endfor %}
 </ul>
+<p class="after-list"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>

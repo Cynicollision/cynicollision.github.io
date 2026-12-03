@@ -2,10 +2,9 @@
 layout: page
 title: About
 permalink: /about/
-lede: I've been writing software professionally since 2012, and working on the Salesforce platform since 2018.
 ---
 
-I'm currently a Salesforce architect working in the {% include link.html url="https://en.wikipedia.org/wiki/Farm_Credit_System" label="Farm Credit System" %}. Before Salesforce, I built applications with .NET, SQL Server, and JavaScript, and did some ServiceNow development.
+I've been writing software professionally since 2012, and working on the Salesforce platform since 2018. I'm currently a Salesforce architect in {% include link.html url="https://en.wikipedia.org/wiki/Farm_Credit_System" label="Farm Credit" %}. Before Salesforce, I built applications with .NET, SQL Server, and JavaScript, and did some ServiceNow development.
 
 ## Education
 

@@ -1,7 +1,5 @@
-# Shown on the home page and in the footer. External links open in a new tab.
+# Shown on the home page and in the footer. Trailhead is linked from the certifications on About instead. External links open in a new tab.
 - title: GitHub
   url: https://github.com/Cynicollision
 - title: LinkedIn
   url: https://www.linkedin.com/in/sean-normoyle-0049b541/
-- title: Trailhead
-  url: https://www.salesforce.com/trailblazer/seannormoyle
