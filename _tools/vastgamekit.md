@@ -2,7 +2,6 @@
 title: VastGameKit
 year: 2026
 years: 2024–2026
-featured: true
 description: A small 2D game engine for the browser, written in TypeScript and drawn on an HTML canvas.
 tech: TypeScript
 links:

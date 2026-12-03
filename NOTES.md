@@ -31,14 +31,14 @@ GitHub Pages builds the site with its built-in Jekyll (the `github-pages` gem pi
 
 ### Adding a project
 
-Create `_games/<slug>.md` or `_tools/<slug>.md`. It's listed on the Projects page (newest `year` first) and gets a page at `/games/<slug>/` or `/tools/<slug>/`. Projects with `featured: true` are also listed on the home page.
+Create `_games/<slug>.md` or `_tools/<slug>.md`. It's listed on the Projects page (newest `year` first) and gets a page at `/games/<slug>/` or `/tools/<slug>/`. Projects with `featured: true` also get a thumbnail card on the home page.
 
 ```yaml
 ---
 title: Nine Lives
 year: 2026                # used for sorting
 years: 2024–2026          # optional; shown instead of year
-featured: true            # optional; also list it on the home page
+featured: true            # optional; also show it as a card on the home page (give it an image)
 description: One sentence, shown in project lists and in link previews.
 tech: TypeScript
 image: /assets/images/example.png

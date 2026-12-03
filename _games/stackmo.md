@@ -1,6 +1,7 @@
 ---
 title: Stackmo
 year: 2018
+featured: true
 description: A puzzle platformer inspired by Block Dude from TI graphing calculators.
 tech: TypeScript
 image: /assets/images/stackmo.png

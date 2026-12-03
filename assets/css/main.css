@@ -305,7 +305,35 @@ main .entry .title {
   .entry.badge .what { align-self: center; }
 }
 
-.after-list { margin-top: .75rem; }
+/* "More about me" and "All projects" links on the home page. */
+.more a::after { content: " →"; }
+
+/* Home page project cards: a thumbnail grid, one column on phones. */
+
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 1.75rem 1.5rem;
+}
+
+.card a { color: var(--ink); text-decoration: none; display: block; }
+.card a:hover .card-title { color: var(--accent); }
+.card a:hover .shot { border-color: var(--accent); }
+
+main .card-title {
+  font-size: 1.1rem;
+  font-style: normal;
+  font-weight: 600;
+  color: inherit;
+  margin: .6rem 0 .2rem;
+}
+
+.card p { margin: 0; color: var(--slate); font-size: .92em; line-height: 1.5; }
+
+.cards + .more { margin-top: 1.5rem; }
 
 /* Games: each is one row, so a title always sits beside (or on phones, directly above) its own screenshot. */
 
