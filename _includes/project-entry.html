@@ -1,7 +1,7 @@
 {%- assign project = include.project -%}
 <article class="project-entry">
   <header class="project-entry-head">
-    <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+    <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
     <span class="when">{{ project.years | default: project.year }}</span>
   </header>
   {%- if project.image %}
@@ -9,6 +9,7 @@
   {%- endif %}
   <div class="project-entry-body">
     <p>{{ project.description }}</p>
+    <p class="more"><a href="{{ project.url | relative_url }}">More info<span class="sr-only"> about {{ project.title }}</span></a></p>
     {% include project-links.html project=project %}
   </div>
 </article>

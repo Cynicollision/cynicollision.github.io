@@ -10,7 +10,8 @@ layout: base
 {% include social-links.html %}
 
 <h2 id="projects">Projects</h2>
-{%- assign featured = site.games | concat: site.tools | where: "featured", true | sort: "year" | reverse %}
+{%- include sorted-projects.html %}
+{%- assign featured = projects | where: "featured", true %}
 <ul class="cards">
 {%- for project in featured %}
 {% include project-card.html project=project %}

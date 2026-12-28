@@ -1,7 +1,7 @@
 ---
 title: Video Poker
 year: 2014
-description: The classic casino card game, and my first finished hobby project.
+description: The classic casino card game.
 tech: JavaScript, jQuery
 image: /assets/images/videopoker.png
 image_alt: "Video Poker: five cards dealt on a green table"
@@ -14,4 +14,4 @@ links:
 redirect_from: /videopoker/
 ---
 
-Video Poker was originally meant to be an Android app by way of Cordova (then called PhoneGap). Its code shows an early insistence on doing things the object-oriented way in JavaScript.
+Video Poker was my first finished hobby project. I built it for the browser, then packaged it as an Android app with PhoneGap (now Apache Cordova); the source includes both versions. Its code shows an early insistence on doing things the object-oriented way in JavaScript.

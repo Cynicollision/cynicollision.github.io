@@ -3,18 +3,9 @@ layout: page
 title: Projects
 permalink: /projects/
 ---
-<h2>Games</h2>
-{%- assign games = site.games | sort: "year" | reverse %}
+{% include sorted-projects.html %}
 <div>
-{%- for game in games %}
-{% include project-entry.html project=game %}
-{%- endfor %}
-</div>
-
-<h2>Tools</h2>
-{%- assign tools = site.tools | sort: "year" | reverse %}
-<div>
-{%- for tool in tools %}
-{% include project-entry.html project=tool %}
+{%- for project in projects %}
+{% include project-entry.html project=project %}
 {%- endfor %}
 </div>

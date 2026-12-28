@@ -2,6 +2,7 @@
 title: Arkdo
 year: 2026
 featured: true
+pinned: true
 description: A fast desktop Markdown viewer for Mac and Windows.
 tech: Tauri, Rust, Svelte, TypeScript
 image: /assets/images/arkdo.png

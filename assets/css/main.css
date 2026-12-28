@@ -305,7 +305,7 @@ main .entry .title {
   .entry.badge .what { align-self: center; }
 }
 
-/* "More about me" and "All projects" links on the home page. */
+/* Links to a fuller page: "More about me", "All projects", and "More info". */
 .more a::after { content: " →"; }
 
 /* Home page project cards: a thumbnail grid, one column on phones. */
@@ -356,7 +356,7 @@ main .card-title {
   gap: 1rem;
 }
 
-main .project-entry-head h3 {
+main .project-entry-head h2 {
   font-size: 1.3rem;
   font-style: normal;
   font-weight: 600;
@@ -367,6 +367,8 @@ main .project-entry-head h3 {
 .project-entry-shot { grid-area: shot; display: block; }
 .project-entry-body { grid-area: body; }
 .project-entry-body p { margin: 0; }
+.project-entry-body .more { margin-top: .45rem; font-size: .95em; }
+.project-entry-body .links { flex-direction: column; align-items: flex-start; margin-top: .2rem; }
 
 @media (min-width: 40em) {
   .project-entry {
