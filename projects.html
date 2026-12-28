@@ -5,16 +5,16 @@ permalink: /projects/
 ---
 <h2>Games</h2>
 {%- assign games = site.games | sort: "year" | reverse %}
-<div class="games">
+<div>
 {%- for game in games %}
-{% include game-entry.html game=game %}
+{% include project-entry.html project=game %}
 {%- endfor %}
 </div>
 
 <h2>Tools</h2>
 {%- assign tools = site.tools | sort: "year" | reverse %}
-<ul class="entries">
+<div>
 {%- for tool in tools %}
 {% include project-entry.html project=tool %}
 {%- endfor %}
-</ul>
+</div>

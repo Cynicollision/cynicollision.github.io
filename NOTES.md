@@ -44,6 +44,7 @@ tech: TypeScript
 image: /assets/images/example.png
 image_alt: What the screenshot shows
 image_bg: "#1b1b2f"       # optional; letterboxes the image on this color instead of cropping
+image_position: left      # optional; keeps the left side when a thumbnail is cropped
 pixel_art: true           # optional; keeps pixel art crisp when scaled
 links:
   - label: Play in your browser

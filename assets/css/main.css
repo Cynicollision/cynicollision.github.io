@@ -237,7 +237,7 @@ main { padding-top: 2.5rem; }
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1h6v6M9 1 1 9' fill='none' stroke='black' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-/* Entries: a year in the left margin, details to the right. Used for tools, credentials, talks, and the engine history. */
+/* Entries: a year in the left margin, details to the right. Used for credentials and talks. */
 
 .entries { list-style: none; margin: 0; padding: 0; }
 
@@ -268,13 +268,13 @@ main .entry .title {
 }
 
 .entry .title a,
-.game-head a {
+.project-entry-head a {
   color: var(--ink);
   text-decoration-color: var(--rule);
 }
 
 .entry .title a:hover,
-.game-head a:hover { text-decoration-color: var(--accent); }
+.project-entry-head a:hover { text-decoration-color: var(--accent); }
 
 .entry p { margin: .15rem 0 0; }
 
@@ -335,20 +335,20 @@ main .card-title {
 
 .cards + .more { margin-top: 1.5rem; }
 
-/* Games: each is one row, so a title always sits beside (or on phones, directly above) its own screenshot. */
+/* Projects page: each project is one row, so a title always sits beside (or on phones, directly above) its own screenshot. */
 
-.game {
+.project-entry {
   display: grid;
   grid-template-areas: "head" "shot" "body";
   gap: .7rem;
   padding: 1.75rem 0;
 }
 
-.game:first-child { padding-top: .5rem; }
+.project-entry:first-child { padding-top: .5rem; }
 
-.game + .game { border-top: 1px solid var(--rule); }
+.project-entry + .project-entry { border-top: 1px solid var(--rule); }
 
-.game-head {
+.project-entry-head {
   grid-area: head;
   display: flex;
   align-items: baseline;
@@ -356,7 +356,7 @@ main .card-title {
   gap: 1rem;
 }
 
-main .game-head h3 {
+main .project-entry-head h3 {
   font-size: 1.3rem;
   font-style: normal;
   font-weight: 600;
@@ -364,12 +364,12 @@ main .game-head h3 {
   margin: 0;
 }
 
-.game-shot { grid-area: shot; display: block; }
-.game-body { grid-area: body; }
-.game-body p { margin: 0; }
+.project-entry-shot { grid-area: shot; display: block; }
+.project-entry-body { grid-area: body; }
+.project-entry-body p { margin: 0; }
 
 @media (min-width: 40em) {
-  .game {
+  .project-entry {
     grid-template-columns: var(--shot-col) 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas: "shot head" "shot body";
@@ -395,6 +395,7 @@ main .game-head h3 {
   object-fit: cover;
 }
 
+.shot.crop-left img { object-position: left; }
 .shot.letterbox img { object-fit: contain; }
 .shot.pixel img { image-rendering: pixelated; }
 
@@ -411,6 +412,8 @@ main .game-head h3 {
   font-variant-numeric: lining-nums;
   margin-bottom: .25rem;
 }
+
+.prose img { display: block; margin: 1.5rem 0; }
 
 .project-shot { margin: 2rem 0; }
 .project-shot .shot { aspect-ratio: auto; }

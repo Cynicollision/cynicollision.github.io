@@ -1,9 +1,14 @@
 {%- assign project = include.project -%}
-<li class="entry">
-  <div class="when">{{ project.years | default: project.year }}</div>
-  <div class="what">
-    <h3 class="title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+<article class="project-entry">
+  <header class="project-entry-head">
+    <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+    <span class="when">{{ project.years | default: project.year }}</span>
+  </header>
+  {%- if project.image %}
+  <a class="project-entry-shot" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include shot.html project=project lazy=true %}</a>
+  {%- endif %}
+  <div class="project-entry-body">
     <p>{{ project.description }}</p>
     {% include project-links.html project=project %}
   </div>
-</li>
+</article>
