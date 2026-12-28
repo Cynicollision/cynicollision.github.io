@@ -1,8 +1,7 @@
 ---
 title: w3wpHUD
 year: 2016
-featured: true
-description: A Visual Studio extension that shows IIS worker process IDs at a glance.
+description: A Visual Studio extension that shows IIS worker process IDs.
 tech: C#
 image: /assets/images/w3wphud.png
 image_alt: "w3wpHUD: a Visual Studio tool window listing two IIS worker processes and their application pools"

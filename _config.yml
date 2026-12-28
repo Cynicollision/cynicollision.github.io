@@ -17,9 +17,9 @@ collections:
 
 defaults:
   - scope: { path: "", type: games }
-    values: { layout: project, section: Games }
+    values: { layout: project }
   - scope: { path: "", type: tools }
-    values: { layout: project, section: Tools }
+    values: { layout: project }
   - scope: { path: "games/stackmo/play/game_debug.html" }
     values: { sitemap: false }
 

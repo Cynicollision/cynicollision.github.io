@@ -1,0 +1,7 @@
+{%- comment -%}
+  Assigns `projects`: every game and tool, pinned ones first, then newest first.
+{%- endcomment -%}
+{%- assign all = site.games | concat: site.tools | sort: "year" | reverse -%}
+{%- assign pinned = all | where: "pinned", true -%}
+{%- assign projects = all | where_exp: "p", "p.pinned != true" -%}
+{%- assign projects = pinned | concat: projects -%}
